@@ -6,6 +6,8 @@ import ActivityPictures from "@/features/Events/ActivitiesPics";
 export interface EventsDetails {
   event: string;
   date: string;
+  /** Last day of the event, or month when only a month is announced (YYYY-MM[-DD]). */
+  endsOn?: string;
   description: string;
   image? : string;
   image1?: string;

@@ -4,6 +4,7 @@ export const events2024_25: Record<string, EventsDetails> = {
   "MTL Korean Youth Camp": {
     event: "MTL Korean Youth Camp",
     date: "August 31 - September 1st 2024",
+    endsOn: "2024-09-01",
     description:
       "The Fondation Communautaire Canadienne-Coréenne du Québec (FCCCQ) has proudly partnered with the AKCSE Quebec YP and YG chapters to host an annual mentorship event. Over the course of two days, 60 participants engaged in mentor presentations and Q&A sessions. This event aims to provide guidance for students that are uncertain about their career choices or future directions. With the support of 32 mentors, students gain a new perspective on how to navigate their professional journeys.",
     image1: "/activities/20242025/Youth Camp/image1.webp",
@@ -16,6 +17,7 @@ export const events2024_25: Record<string, EventsDetails> = {
   "Orientation Night": {
     event: "Orientation Night",
     date: "September 20th 2024",
+    endsOn: "2024-09-20",
     description:
       "The AKCSE McGill Chapter hosts annual orientations to connect new and returning Korean-Canadian McGill community members. The event serves as an opportunity to introduce the AKCSE Team, and outline any initiatives for the upcoming academic year. Through fun activities and games, participants engage in the community and build a network of students who are in similar fields of study. This is an excellent opportunity to start the school year and welcome any new YG School Chapter community members.",
     image1: "/activities/20242025/ot/image1.webp",
@@ -29,6 +31,7 @@ export const events2024_25: Record<string, EventsDetails> = {
   "YG Seminar": {
     event: "YG Seminar",
     date: "October 18th 2024 & October 25th 2024",
+    endsOn: "2024-10-25",
     description:
       "The YG seminar invites professionals from different STEM fields such as medicine, IT, engineering, and natural sciences. This is an excellent opportunity for students to gain a bigger picture of what it's like to be in research or industry by listening to their journey and firsthand experience over the years. The seminar is also an excellent chance for students to directly ask presenters in a more approachable environment.",
     image1: "/activities/20242025/Seminar/image1.webp",
@@ -42,6 +45,7 @@ export const events2024_25: Record<string, EventsDetails> = {
   "Beyond Boundaries 2024": {
     event: "Beyond Boundaries 2024",
     date: "November 2nd 2024",
+    endsOn: "2024-11-02",
     description:
       "Beyond Boundaries aims to bring together some of the brightest students and early-career professionals from across Eastern Canada (GTLO, Ottawa, Montreal) to explore cutting edge research, showcase innovative projects, and exchange ideas that shape the future of STEM. The 2024 event is held at the University of Toronto.",
     image1: "/activities/20242025/minickc/image1.webp",
@@ -54,6 +58,7 @@ export const events2024_25: Record<string, EventsDetails> = {
   Ideathon: {
     event: "Ideathon",
     date: "November 16th 2024",
+    endsOn: "2024-11-16",
     description:
       "In preparation for hackathon events, students from diverse programs in McGill unleash their creativity and technical skills by brainstorming clever applications and websites, which can eventually become an AKCSE summer project. Unlike hackathons, the event is open to all faculties and majors. Students have the opportunity to gain valuable feedback from professionals in YP Quebec and experience practical tools such as Figma.",
     image1: "/activities/20242025/Ideathon/image1.webp",
@@ -66,6 +71,7 @@ export const events2024_25: Record<string, EventsDetails> = {
   "Meet Your Mentor": {
     event: "Meet Your Mentor",
     date: "March 22nd 2025",
+    endsOn: "2025-03-22",
     description:
       "Every year, Korean clubs at McGill MECA x KSS x AKCSE hold a mentoring event, aimed at creating a networking space between our Korean students and esteemed individuals from various fields, including management, medicine and health sciences, engineering, law, IT and others. The purpose of this gathering is to foster connections, share experiences, and provide our students with insights into different career paths. ",
     image1: "/activities/20242025/MYM/image1.webp",
@@ -78,6 +84,7 @@ export const events2024_25: Record<string, EventsDetails> = {
   "CKC 2025": {
     event: "CKC 2025",
     date: "July 27th - August 1st 2025",
+    endsOn: "2025-08-01",
     description:
       "CKC is an annual international conference co-hosted by AKCSE and KOFST (Korean Frederation of Science and Technology Societies), bringing together experts, researchers, and students from various STEM fields to discuss and exchange ideas on cutting-edge technologies and innovations.",
     image1: "/activities/20242025/CKC/image1.webp",
@@ -93,6 +100,7 @@ export const events2025_26: Record<string, EventsDetails> = {
   "MTL Korean Youth Camp": {
     event: "MTL Korean Youth Camp",
     date: "August 30 - August 31st 2025",
+    endsOn: "2025-08-31",
     description:
       "The Montreal Korean Youth Camp will be held, offering networking and career counseling opportunities with mentors from various fields, along with informative programs such as McGill campus tours, seminars, and discussions.",
     image1: "/activities/20252026/Youth Camp/image1.webp",
@@ -105,6 +113,7 @@ export const events2025_26: Record<string, EventsDetails> = {
   "Orientation Night": {
     event: "Orientation Night",
     date: "September 19th 2025",
+    endsOn: "2025-09-19",
     description:
       "The McGill Welcome Orientation, hosted by AKCSE and KSA, features a full lineup of food, music, and networking to kick off your university life. Open to all new and returning students, it’s an excellent chance to make new friends and unforgettable memories.",
     image1: "/activities/20252026/ot/image1.webp",
@@ -117,6 +126,7 @@ export const events2025_26: Record<string, EventsDetails> = {
   "CV/Resume Workshop": {
     event: "CV/Resume Workshop",
     date: "November 15th 2025",
+    endsOn: "2025-11-15",
     description:
       "Mentors from AKCSE YP Chapter will help you refine your CV or résumé with real feedback and examples. Perfect for students in STEM fields preparing for internships, research, or job applications.",
     image1: "/activities/20252026/cvworkshop/image1.webp",
@@ -130,6 +140,7 @@ export const events2025_26: Record<string, EventsDetails> = {
   "Eastern Canada Symposium": {
     event: "Eastern Canada Symposium",
     date: "November 29th 2025",
+    endsOn: "2025-11-29",
     description:
       "Eastern Canada Symposium aims to bring together some of the brightest students and early-career professionals from across Eastern Canada (GTLO, Ottawa, Montreal) to explore cutting edge research, showcase innovative projects, and exchange ideas that shape the future of STEM. The 2025 event is held at the University of Toronto.",
     image1: "/activities/20242025/minickc/image3.webp",
@@ -142,6 +153,7 @@ export const events2025_26: Record<string, EventsDetails> = {
   Ideathon: {
     event: "Ideathon",
     date: "February 21st 2026",
+    endsOn: "2026-02-21",
     description:
       "In preparation for hackathon events, students from diverse programs in McGill unleash their creativity and technical skills by brainstorming clever applications and websites, which can eventually become an AKCSE summer project. Unlike hackathons, the event is open to all faculties and majors. Students have the opportunity to gain valuable feedback from professionals in YP Quebec and experience practical tools such as Figma.",
     image1: "/activities/20252026/Ideathon/image1.webp",
@@ -155,6 +167,7 @@ export const events2025_26: Record<string, EventsDetails> = {
   "Undergraduate Research Day": {
     event: "Undergraduate Research Day",
     date: "Jan 31st 2026",
+    endsOn: "2026-01-31",
     description:
       "This is a low-pressure opportunity to practice presenting your research, projects, or academic interests and receive constructive feedback from evaluators.",
     image1: "/activities/20252026/UndergraduateResearchDay/image1.webp",
@@ -179,6 +192,7 @@ export const events2025_26: Record<string, EventsDetails> = {
   "Meet Your Mentor": {
     event: "Meet Your Mentor",
     date: "March 21st 2026",
+    endsOn: "2026-03-21",
     description:
       "Every year, Korean clubs at McGill KSA x AKCSE hold a mentoring event, aimed at creating a networking space between our Korean students and esteemed individuals from various fields, including management, medicine and health sciences, engineering, law, IT and others. The purpose of this gathering is to foster connections, share experiences, and provide our students with insights into different career paths. ",
     image1: "/activities/20242025/MYM/image1.webp",
@@ -195,6 +209,7 @@ export const events2026_27: Record<string, EventsDetails> = {
   "MTL Korean Youth Camp": {
     event: "MTL Korean Youth Camp",
     date: "August 29 – 30, 2026",
+    endsOn: "2026-08-30",
     description:
       "The Foundation Communautaire Canadienne-Coréenne du Québec (FCCCQ), in collaboration with AKCSE McGill and KSA McGill, successfully hosted its annual mentorship event. Over the course of two days, students connected with experienced mentors through presentations, discussions, and Q&A sessions. The event provided an opportunity for students to explore different career paths, gain insights from professionals, and reflect on their own academic and professional goals. With the support of 16 mentors, participants gained valuable perspectives and practical guidance to help navigate their next steps. ",
     image1: "/activities/20262027/MTL Korean Youth Camp/image1.webp",
@@ -204,6 +219,7 @@ export const events2026_27: Record<string, EventsDetails> = {
   "Orientation Night": {
     event: "Orientation Night",
     date: "September 18th, 2026",
+    endsOn: "2026-09-18",
     description:
       "The McGill Welcome Orientation, hosted by AKCSE and KSA, brought our student community together for an unforgettable evening to launch the new academic year. New and returning students gathered to enjoy a packed lineup featuring delicious food, fantastic music, and a vibrant atmosphere from start to finish. It was an incredible night filled with lively conversations, new connections, and memorable moments as everyone reconnected and celebrated the start of another exciting semester at McGill.",
     image1: "/activities/20262027/Orientation Night/image1.webp",
@@ -213,6 +229,7 @@ export const events2026_27: Record<string, EventsDetails> = {
   "Eastern Canada Symposium": {
     event: "Eastern Canada Symposium",
     date: "October 3rd, 2026",
+    endsOn: "2026-10-03",
     description:
       "The Eastern Canada Symposium brings together students and early-career professionals from across Eastern Canada, including GTLO, Ottawa, and Montreal, to connect, share ideas, and explore emerging developments in STEM. The 2026 symposium will be held in Montreal, featuring research presentations, innovative projects, and opportunities for participants to exchange knowledge, build professional connections, and engage with the next generation of STEM research and innovation.",
     image1: "/activities/20262027/Eastern Canada Symposium/image1.webp",
@@ -222,12 +239,14 @@ export const events2026_27: Record<string, EventsDetails> = {
   "YG-YP Collaborative Christmas Party": {
     event: "YG-YP Collaborative Christmas Party",
     date: "December 2026",
+    endsOn: "2026-12",
     description:
       "The YG-YP Collaborative Christmas Party brings together members of the YG and YP communities for an evening of celebration, connection, and networking. The event will provide an opportunity for young professionals and community members to come together in a relaxed and festive setting, strengthen relationships, and celebrate the achievements and connections built throughout the year. Through social activities and meaningful conversations, the gathering aims to foster a stronger sense of community and encourage continued collaboration between the YG and YP groups.",
   },
   "Research & Internship Workshop": {
     event: "Research & Internship Workshop",
     date: "January 2027",
+    endsOn: "2027-01",
     description:
       "The Research & Internship Workshop will support students and early-career participants in preparing for upcoming summer internship opportunities. The event will feature presentations from research and industry leaders, offering insights into what organizations look for in successful internship candidates and how participants can better position themselves for these opportunities. The workshop will also include practical sessions such as CV development, career preparation, and networking, giving participants the tools, guidance, and confidence to approach the upcoming internship recruitment season.",
     image1: "/activities/20252026/cvworkshop/image1.webp",
@@ -237,6 +256,7 @@ export const events2026_27: Record<string, EventsDetails> = {
   "Meet Your Mentor": {
     event: "Meet Your Mentor",
     date: "March 2027",
+    endsOn: "2027-03",
     description:
       "The annual Meet Your Mentor event, hosted in collaboration between KSA McGill and AKCSE McGill, provides students with the opportunity to connect with experienced professionals and mentors across a wide range of career fields. Through small-group discussions, networking, and open conversations, participants can learn about different academic and professional journeys in areas such as business and management, medicine and health sciences, engineering, law, technology, and more. The event is designed to encourage meaningful mentorship, broaden students’ understanding of potential career pathways, and provide practical insights into navigating their own academic and professional development.",
     image1: "/activities/20242025/MYM/image1.webp",

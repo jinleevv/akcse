@@ -5,6 +5,8 @@ export interface MemberInfo {
   instagram: string;
   linkedin: string;
   github?: string;
+  // Clockwise display correction for each photo, in gallery order.
+  photoRotations?: (0 | 90 | 180 | 270)[];
   // Adjust only the card portrait; gallery photos keep their original framing.
   avatar?: {
     position: string;
@@ -117,6 +119,7 @@ export const executiveMembers2024_25: Executive[] = [
         github: "https://github.com/danana0304",
       },
       allison: {
+        photoRotations: [90, 0, 0],
         major: "Computer Science",
         mbti: "I(N/S)TJ",
         intro:
@@ -404,6 +407,7 @@ export const executiveMembers2026_27: Executive[] = [
         linkedin: "",
       },
       hyoeun: {
+        photoRotations: [90, 90, 90],
         major: "Computer Science and Biology",
         mbti: "ENTP",
         intro:

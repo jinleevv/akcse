@@ -23,7 +23,7 @@ const projectsInfo : Record<string, Project> = {
     achievements:
       "The launch of AKCSE McGill enabled the successful development of a functional website, providing students with updates on events. As an evolving project, it creates an environment that fosters a community where individuals can contribute their inputs to the development of AKCSE McGill.",
     description:
-      "AKCSE McGill is a website that students within the student body collaboratively create. The website serves as a space where individuals can be informed about events, intitiatives, and updates within AKCSE; this platform also offers hands-on experiences for members to gain learning opportunities through web development and GitHub Collaboration both within and outside the club.",
+      "A student-built website for AKCSE events, projects, and club updates. Members maintain it together while learning web development and GitHub collaboration.",
     link: "https://github.com/jinleevv/akcse",
   },
   Ed_Block: {
@@ -36,7 +36,7 @@ const projectsInfo : Record<string, Project> = {
     achievements:
       "We used different methods of preprocessing and machine learning models to test and compare results. Stop word removal along with Naive Bayes classifier proved to be the most effective. It achieved a maximum accuracy of 90% with the Naive Bayes classifier.",
     description:
-      "As one of the biggest platforms for various groups to consume media, YouTube has one solution for censoring potentially harmful content: manual flagging by users. Taking one step further, the AKCSE Life Science (LS) and Computer Science (CS) divisions collaborated to develop a Chrome extension powered by machine learning (ML), specifically to automatically moderate YouTube content and help prevent ED-triggering videos.",
+      "A Chrome extension that uses machine learning to identify and filter YouTube content related to extreme diets. Built together by our Life Science and Computer Science divisions.",
     link: "https://github.com/TaewonHwang02/Akcse_project2024",
   },
   Orally: {
@@ -50,31 +50,19 @@ const projectsInfo : Record<string, Project> = {
     achievements:
       "We were successfully able to develop an app that users can mentally prepare themselves for their visit, better understand their conditions, and learn more about the conditions they are suspected of having. This helps users to reduce anxiety and stress caused by dental visits and encourages users to seek appropriate treatment by providing a simple and efficient assessment tool of oral health symptoms, our app aims to help reduce oral health disparities and promote more significant oral health equity. Additionally, the app allows users to record their symptoms and pain level each day, which they can bring to their dentist for a more precise and accurate diagnosis.",
     description:
-      "Orally is an app designed to address the oral health disparities that exist in our society and promote oral health equity. Many individuals hesitate to visit the dentist due to dentophobia or the high cost of treatments, resulting in inadequate oral health management. This app aims to empower users by providing them with a reliable assessment tool for orofacial pain and related conditions.",
+      "An oral health app that helps users record symptoms and pain levels, learn about oral health, and prepare for a visit to the dentist.",
     link: "https://github.com/emshlee/orally",
   },
 };
 
 export default function ProjectsDisplay() {
   return (
-    <section id="explore-projects" className="scroll-mt-8 border-t border-gray-100 pt-8" aria-labelledby="project-collection-title">
-      <div className="mb-7 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-        <div>
-          <p className="mb-2.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-gray-500">
-            Made by our community
-          </p>
-          <h2 id="project-collection-title" className="text-3xl font-semibold tracking-tight">
-            Small beginnings. <span className="text-orange-700">Real possibilities.</span>
-          </h2>
-          <p className="mt-3 text-sm text-gray-500">
-            Meet the projects, the ideas behind them, and the people who made them happen.
-          </p>
-        </div>
-        <span className="shrink-0 text-xs text-gray-500">
-          {Object.keys(projectsInfo).length} projects to explore
-        </span>
+    <section id="explore-projects" aria-labelledby="project-collection-title">
+      <div className="projects-list-heading">
+        <h2 id="project-collection-title">Member projects</h2>
+        <span>{Object.keys(projectsInfo).length} projects</span>
       </div>
-      <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <div>
         {Object.entries(projectsInfo).map(([projectName, details]) => (
           <ProjectCard
             key={projectName}
